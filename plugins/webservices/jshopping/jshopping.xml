@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="webservices" method="upgrade">
+	<name>Web Services JoomShopping</name>
+	<author>MAXXmarketing GmbH</author>
+	<creationDate>2024</creationDate>
+	<version>1.0.0</version>
+	<description>Web Services adapter for JoomShopping</description>
+	<namespace path="src">Joomla\Plugin\WebServices\Jshopping</namespace>
+	<files>
+		<folder plugin="jshopping">services</folder>
+		<folder>src</folder>
+	</files>
+</extension>
